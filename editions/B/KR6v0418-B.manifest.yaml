@@ -19,7 +19,7 @@ metadata:
     short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0418_000-B.yaml, hash: 'sha256:cc572dc6905416d35f1b3ef21466d5ebd5d1ba9bdb9beaaf45b49df80e0065cc'}
+  - {seq: 0, filename: KR6v0418_000-B.yaml, hash: 'sha256:be9d3bdb4871a8c2841ba3ab1936e22ef9bcd4d025a348c8249fb989235e2298'}
   - {seq: 1, filename: KR6v0418_001-B.yaml, hash: 'sha256:3de50abf6808f31a9ea1fc9788c73eb3f134117829b911a540b2e5fd77e63b25'}
   - {seq: 2, filename: KR6v0418_002-B.yaml, hash: 'sha256:82a7f802023c7dfb3c14363b620789fdf309dc7160a6d8305b2bcf8332968abe'}
   - {seq: 3, filename: KR6v0418_003-B.yaml, hash: 'sha256:df13ea66e4ce35b6e4a6c2db7975b3063362efe4fb63e7341468c3ff4c99aaf2'}
@@ -30,7 +30,7 @@ assets:
   - {seq: 8, filename: KR6v0418_008-B.yaml, hash: 'sha256:c54643f184bd36b1a456a38170bac320260062646614cd588c31066d733fc143'}
   - {seq: 9, filename: KR6v0418_009-B.yaml, hash: 'sha256:8953d7d9070ae656004b8e12b81312b3ee1770e0cddaae03924393504d888e88'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0418_000-B.markers.yaml, hash: 'sha256:0a40693d63112e41093e01e537ec17b1b1f50d2cdd1f4ea2246ba9277474f884'}
+  - {seq: 0, role: markers, filename: assets/KR6v0418_000-B.markers.yaml, hash: 'sha256:e2ae6c87bf92efab9dce4e7084126994f9a3c035cad4e02bf1d2ca67e25821e6'}
   - {seq: 1, role: markers, filename: assets/KR6v0418_001-B.markers.yaml, hash: 'sha256:6e4abc18858c1898209750a12a2313b70343effa60a5359518a4f1af5a692464'}
   - {seq: 2, role: markers, filename: assets/KR6v0418_002-B.markers.yaml, hash: 'sha256:8dd849683470bca2dc07bc4e0f6dd21f78fa84410dd4d7a04368c108dd9d4c3a'}
   - {seq: 3, role: markers, filename: assets/KR6v0418_003-B.markers.yaml, hash: 'sha256:3f7ab08ab4e78ffb4257caaa6b26157a0bb897aa641fcabcd6d0c731b5809ae7'}
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0418_B_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -55,7 +55,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0418_B_000-mulu-2
     span:
-    - front
+    - body
     - 300
     - 300
   label: 題
@@ -65,7 +65,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0418_B_000-mulu-3
     span:
-    - front
+    - body
     - 414
     - 414
   label: 原書目錄
@@ -2291,4 +2291,4 @@ table_of_contents:
   label: 跋
   type: mulu
   level: 1
-hash: sha256:fa6f4306be0b03c9fd66944afeb4ceab6f214272046b7145e1aa810fa1c7f6d4
+hash: sha256:21bb3865ff79b3f5d2b079af8cbbfe77b9d6e52fee7078c42ca9d5677c643539
